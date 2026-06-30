@@ -1,0 +1,7 @@
+{
+    "glass": 0,
+    "metal": 1,
+    "organic": 2,
+    "paper": 3,
+    "plastic": 4
+}

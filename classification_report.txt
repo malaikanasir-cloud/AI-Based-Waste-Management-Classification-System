@@ -1,0 +1,14 @@
+Test Accuracy: 89.26%
+Test Loss    : 0.3348
+
+              precision    recall  f1-score   support
+
+       glass       0.74      0.92      0.82       108
+       metal       0.86      0.86      0.86       111
+     organic       0.97      0.99      0.98       211
+       paper       0.95      0.93      0.94       152
+     plastic       0.87      0.67      0.76       107
+
+    accuracy                           0.89       689
+   macro avg       0.88      0.87      0.87       689
+weighted avg       0.90      0.89      0.89       689

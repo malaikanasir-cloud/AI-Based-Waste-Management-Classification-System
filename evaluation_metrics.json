@@ -1,0 +1,92 @@
+{
+  "accuracy": 89.26,
+  "loss": 0.3348,
+  "total_test_images": 689,
+  "correct_predictions": 615,
+  "labels": [
+    "glass",
+    "metal",
+    "organic",
+    "paper",
+    "plastic"
+  ],
+  "confusion_matrix": [
+    [
+      99,
+      4,
+      0,
+      0,
+      5
+    ],
+    [
+      8,
+      95,
+      4,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      208,
+      2,
+      1
+    ],
+    [
+      2,
+      3,
+      3,
+      141,
+      3
+    ],
+    [
+      24,
+      8,
+      0,
+      3,
+      72
+    ]
+  ],
+  "per_class": {
+    "glass": {
+      "precision": 0.7444,
+      "recall": 0.9167,
+      "f1_score": 0.8216,
+      "support": 108
+    },
+    "metal": {
+      "precision": 0.8636,
+      "recall": 0.8559,
+      "f1_score": 0.8597,
+      "support": 111
+    },
+    "organic": {
+      "precision": 0.9674,
+      "recall": 0.9858,
+      "f1_score": 0.9765,
+      "support": 211
+    },
+    "paper": {
+      "precision": 0.9527,
+      "recall": 0.9276,
+      "f1_score": 0.94,
+      "support": 152
+    },
+    "plastic": {
+      "precision": 0.8675,
+      "recall": 0.6729,
+      "f1_score": 0.7579,
+      "support": 107
+    }
+  },
+  "macro_avg": {
+    "precision": 0.8791,
+    "recall": 0.8718,
+    "f1_score": 0.8711
+  },
+  "weighted_avg": {
+    "precision": 0.897,
+    "recall": 0.8926,
+    "f1_score": 0.8914
+  }
+}

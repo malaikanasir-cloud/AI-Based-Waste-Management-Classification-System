@@ -1,0 +1,50 @@
+[
+  {
+    "id": 5,
+    "timestamp": "30 Jun 2026, 18:51:40",
+    "category": "glass",
+    "confidence": 79.1,
+    "source": "camera",
+    "disposal": "Place in the glass recycling bin. Rinse containers before disposal."
+  },
+  {
+    "id": 4,
+    "timestamp": "30 Jun 2026, 18:51:32",
+    "category": "glass",
+    "confidence": 79.1,
+    "source": "camera",
+    "disposal": "Place in the glass recycling bin. Rinse containers before disposal."
+  },
+  {
+    "id": 3,
+    "timestamp": "29 Jun 2026, 00:43:00",
+    "category": "paper",
+    "confidence": 81.4,
+    "source": "upload",
+    "disposal": "Place in the paper recycling bin. Keep paper dry and free from food contamination."
+  },
+  {
+    "id": 2,
+    "timestamp": "29 Jun 2026, 00:42:09",
+    "category": "organic",
+    "confidence": 99.9,
+    "source": "upload",
+    "disposal": "Place in the compost bin. Organic waste can be composted and used as natural fertiliser."
+  },
+  {
+    "id": 1,
+    "timestamp": "29 Jun 2026, 00:34:32",
+    "category": "plastic",
+    "confidence": 90.6,
+    "source": "camera",
+    "disposal": "Place in the plastic recycling bin. Check the recycling number on the container bottom."
+  },
+  {
+    "id": 0,
+    "timestamp": "29 Jun 2026, 00:31:26",
+    "category": "metal",
+    "confidence": 60.9,
+    "source": "camera",
+    "disposal": "Place in the metal recycling bin. Flatten cans to save space. Clean before disposal."
+  }
+]
